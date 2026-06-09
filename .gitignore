@@ -1,0 +1,35 @@
+# Maven build
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.classpath
+*.project
+*.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Database
+data/
+
+# Uploads
+uploads/
+
+# Node
+node_modules/
+dist/
+
+# Stale error files
+compile_error.txt
+err.txt

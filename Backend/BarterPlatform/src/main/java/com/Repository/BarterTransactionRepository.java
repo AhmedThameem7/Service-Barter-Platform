@@ -1,0 +1,15 @@
+package com.BarterPlatform.Repository;
+
+import java.util.List;
+import org.springframework.data.jpa.repository.JpaRepository;
+import com.BarterPlatform.Entity.BarterTransaction;
+import com.BarterPlatform.Enum.TransactionStatus;
+
+public interface BarterTransactionRepository extends JpaRepository<BarterTransaction, Long> {
+	
+    List<BarterTransaction> findByStatus(TransactionStatus status);
+    List<BarterTransaction> findByBuyerId(Long buyerId);
+    List<BarterTransaction> findByProviderId(Long providerId);
+
+    
+}
